@@ -33,9 +33,3 @@ The public repository includes retrieval checks and offline reproduction of the 
 #### My contribution
 
 I was responsible for study design, execution controls, statistical analysis, and reporting. I kept both builds of each question together in the paired analysis. Codex assisted the team with code and analysis.
-
-### [Schedule-Free Optimization](https://github.com/heliossoong/schedule-free-optimization-research)
-
-I reproduced Schedule-Free AdamW on FashionMNIST with three paired seeds, equal learning-rate search budgets, and an isolated final test.
-
-Schedule-Free reached the 90% validation accuracy threshold sooner than cosine AdamW in these runs. Full training times were similar, and cosine AdamW finished with higher test accuracy.
