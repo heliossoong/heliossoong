@@ -2,7 +2,7 @@
 
 I'm currently pursuing an **MSc in Data Science** at [The Chinese University of Hong Kong, Shenzhen](https://www.cuhk.edu.cn/en?utm_source=chatgpt.com), where I've studied machine learning, natural language processing, data mining, optimization, and generative AI. I earned my BEcon at [Huazhong University of Science and Technology](https://english.hust.edu.cn/?utm_source=chatgpt.com). I was admitted to the Honors Class and later received both the Merit Student distinction and a scholarship for academic excellence.
 
-My interests lie at the intersection of **decision science and AI**. Drawing on my background in mathematical economics and data science, I’m particularly interested in designing and evaluating AI systems that help people make better decisions under uncertainty. During my internship at CUHK-Shenzhen’s AI Decision Making Lab, I worked on [FrontMind](https://www.frontmind.cn/), focusing on **RAG agent evaluation and user experience**.
+My interests lie at the intersection of **decision science and AI**. Drawing on my background in mathematical economics and data science, I focus on designing and evaluating AI systems that help people make better decisions under uncertainty. During my internship at CUHK-Shenzhen’s AI Decision Making Lab, I worked on [FrontMind](https://www.frontmind.cn/), focusing on **RAG agent evaluation and user experience**.
 
 *🌏 Photography is my way of seeing the world.<br>
 📸 I keep a [visual diary](https://heliossoong.github.io/photosophy/en/) of my journeys, from the first blush on Mount Fuji 🗻 unto the last glow upon the Mediterranean 🌊.*
