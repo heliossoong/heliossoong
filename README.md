@@ -1,0 +1,41 @@
+# Applied AI & Machine Learning Engineer
+
+I evaluate machine learning systems and build AI tools that help people make decisions.
+
+## Selected projects
+
+### [Language Model Sampling Coverage](https://github.com/heliossoong/llm-sampling-coverage)
+
+I trained two Qwen3-1.7B LoRA adapters with a course framework and compared supervised fine-tuning with on-policy distillation.
+
+On IFEval, distillation yielded 1,487 passing responses versus 1,467 for supervised fine-tuning, from 2,164 draws per adapter. Across four draws per prompt, it covered 417 of 541 prompts versus 418. The two training configurations used different budgets.
+
+The repository includes offline table checks and separate studies on checkpoint selection and GRPO rewards.
+
+### [HalfBlue](https://github.com/heliossoong/halfblue-photography-agent)
+
+Our seven-person course team built a photography coach that plans shoots around light and gear and suggests what to change after a trial shot.
+The repository includes two scripted sessions you can replay offline in Streamlit.
+
+#### My contribution
+
+I led product decisions and defined the photography rules and conversation flow. I limited trial feedback to two adjustments a photographer could try on the next frame.
+Codex assisted with the interface, tests, and replay adaptation.
+
+### [Synthetic RAG Index Audit](https://github.com/heliossoong/synthetic-rag-index-audit)
+
+Our course team tested whether checking individual claims improves a synthetic RAG index when a failed check replaces the entire passage.
+
+Across two exploratory builds, grounded answers changed from 146/200 to 144/200. The reported 95% paired bootstrap interval was −6 to +4 percentage points.
+
+The public repository includes retrieval checks and offline reproduction of the study tables.
+
+#### My contribution
+
+I was responsible for study design, execution controls, statistical analysis, and reporting. I kept both builds of each question together in the paired analysis. Codex assisted the team with code and analysis.
+
+### [Schedule-Free Optimization](https://github.com/heliossoong/schedule-free-optimization-research)
+
+I reproduced Schedule-Free AdamW on FashionMNIST with three paired seeds, equal learning-rate search budgets, and an isolated final test.
+
+Schedule-Free reached the 90% validation accuracy threshold sooner than cosine AdamW in these runs. Full training times were similar, and cosine AdamW finished with higher test accuracy.
