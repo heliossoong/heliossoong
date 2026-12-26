@@ -14,7 +14,7 @@ On IFEval, distillation yielded 1,487 passing responses versus 1,467 for supervi
 
 The repository includes offline table checks and separate studies on checkpoint selection and GRPO rewards.
 
-### [HalfBlue](https://github.com/heliossoong/halfblue-photography-agent) - AI photography coach
+### [HalfBlue](https://github.com/heliossoong/halfblue-photography-agent) - AI Photography Agent
 
 Our seven-person course team built a photography coach that plans shoots around light and gear and suggests what to change after a trial shot.
 The repository includes two scripted sessions you can replay offline in Streamlit.
