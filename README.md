@@ -1,5 +1,7 @@
 # Applied AI & Machine Learning Engineer
 
+## 👋 Hi, I'm Elio
+
 I evaluate machine learning systems and build AI tools that help people make decisions.
 
 🌍 Photography is my favorite way to explore a new place.
