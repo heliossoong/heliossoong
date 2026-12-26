@@ -2,6 +2,8 @@
 
 I evaluate machine learning systems and build AI tools that help people make decisions.
 
+Photography is my favorite way to explore a new place. I keep a [visual diary of my travels](https://heliossoong.github.io/photography/en/), from a railway crossing in Kyoto to the last light on the hillside houses of Manarola.
+
 ## Selected projects
 
 ### [Language Model Sampling Coverage](https://github.com/heliossoong/llm-sampling-coverage)
