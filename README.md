@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Elio
 
-I'm pursuing an MSc in Data Science at CUHK-Shenzhen. Before that, I earned my BEcon at Huazhong University of Science and Technology. My coursework includes machine learning, natural language processing, data mining, optimization, and generative AI.
+I'm currently pursuing an MSc in Data Science at CUHK-Shenzhen, where I've studied machine learning, natural language processing, data mining, optimization, and generative AI. I earned my BEcon at Huazhong University of Science and Technology. I was admitted to the Honors Class and later received both the Merit Student distinction and a scholarship for academic excellence.
 
 What draws me to both data science and economics is how people make decisions and how AI can help. I worked on [FrontMind](https://www.frontmind.cn/) during my internship at CUHK-Shenzhen's AI Decision Making Lab.
 
