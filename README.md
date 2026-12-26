@@ -1,8 +1,6 @@
 # 👋 Hi, I'm Elio
 
-🎓 I’m pursuing an MSc in Data Science at CUHK-Shenzhen. I earned my BEcon at Huazhong University of Science and Technology.
-
-💡 I’m interested in how people make decisions and how AI can help. I worked on FrontMind as an intern at CUHK-Shenzhen’s AI Decision Making Lab.
+I’m pursuing an MSc in Data Science at CUHK-Shenzhen. I earned my BEcon at Huazhong University of Science and Technology. I’m interested in how people make decisions and how AI can help. I worked on FrontMind as an intern at CUHK-Shenzhen’s AI Decision Making Lab.
 
 🌍 Photography is my favorite way to explore a new place.<br>
 📸 I keep a [visual diary of my travels](https://heliossoong.github.io/photography/en/), from the first light on Mount Fuji 🗻 to the last glow over the Mediterranean 🌊.
