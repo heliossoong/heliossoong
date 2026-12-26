@@ -1,9 +1,7 @@
-# Applied AI & Machine Learning Engineer
-
 # 👋 Hi, I'm Elio
 
-I evaluate machine learning systems and build AI tools that help people make decisions.
-
+🎓 I’m pursuing an MSc in Data Science at The Chinese University of Hong Kong, Shenzhen. I earned my bachelor’s degree in Economics at Huazhong University of Science and Technology.<br>
+💡 I’m interested in how people make decisions and how AI can help. I worked on FrontMind as an intern at CUHK-Shenzhen’s AI Decision Making Lab.<br>
 🌍 Photography is my favorite way to explore a new place.<br>
 📸 I keep a [visual diary of my travels](https://heliossoong.github.io/photography/en/), from the first light on Mount Fuji 🗻 to the last glow over the Mediterranean 🌊.
 
