@@ -4,8 +4,8 @@ I'm currently pursuing an **MSc in Data Science** at [The Chinese University of 
 
 My background in mathematical economics and data science has led me to the intersection of **decision science and AI**. I’m particularly interested in designing and evaluating AI systems that help people make better decisions under uncertainty. During my internship at CUHK-Shenzhen’s AI Decision Making Lab, I worked on [FrontMind](https://www.frontmind.cn/), focusing on **RAG agent evaluation and user experience**.
 
-*🌏 Photography is my way of seeing the world.<br>
-📸 I keep a [visual diary](https://heliossoong.github.io/photosophy/en/) of my journeys, from the first blush on Mount Fuji 🗻 unto the last glow upon the Mediterranean 🌊.*
+🌏 Photography is my way of seeing the world.<br>
+📸 I keep a [visual diary](https://heliossoong.github.io/photosophy/en/) of my journeys, from the first blush on Mount Fuji 🗻 unto the last glow upon the Mediterranean 🌊.
 
 ## 🛠️ Selected projects
 
