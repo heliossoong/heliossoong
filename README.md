@@ -9,7 +9,7 @@ My background in mathematical economics and data science has led me to the inter
 
 ## 🛠️ Selected projects
 
-### [Language Model Sampling Coverage](https://github.com/heliossoong/llm-sampling-coverage)
+### [Testing how well AI follows instructions](https://github.com/heliossoong/llm-sampling-coverage)
 
 With four attempts at each of 541 IFEval prompts, on-policy distillation yielded **20 more passing answers but covered one fewer prompt** than supervised fine-tuning.
 
