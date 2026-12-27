@@ -20,7 +20,7 @@ I gave both models four tries at each of 541 IFEval tasks. The second produced *
 HalfBlue plans a shoot around the picture you want, the local forecast and the gear you have. It uses plain language so even beginners can agree on what to try before the light changes. [Feedback on a test shot](https://github.com/heliossoong/halfblue-photography-agent#the-team) can guide a quick adjustment or explain why it works and what to practice next.
 
 #### My contribution
-I led our seven-person team in building HalfBlue with Python, Streamlit and PostgreSQL. Drawing on my experience as a photographer, I set product priorities and defined the photography rules and conversation flow behind our two Dify workflows for shoot planning and photo review. I also helped improve mobile usability and system performance.
+I **led our seven-person team** in building HalfBlue with Python, Streamlit and PostgreSQL. Drawing on my experience as a photographer, I set product priorities and defined the photography rules and conversation flow behind our two Dify workflows for shoot planning and photo review. I also helped improve mobile usability and system performance.
 
 ### [Fact-Checking a RAG Index](https://github.com/heliossoong/synthetic-rag-index-audit)
 
