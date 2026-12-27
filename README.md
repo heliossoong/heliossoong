@@ -17,13 +17,11 @@ I gave both models four tries at each of 541 IFEval tasks. The second produced *
 
 ### [HalfBlue, your AI photography coach](https://github.com/heliossoong/halfblue-photography-agent)
 
-Our seven-person course team built a photography coach that plans shoots around light and gear and suggests what to change after a trial shot.
-The repository includes two scripted sessions you can replay offline in Streamlit.
+Our seven-person course team built HalfBlue to help photographers choose where and when to shoot based on the available light and gear. It [reviews a test shot](https://github.com/heliossoong/halfblue-photography-agent#the-team) and suggests what to change for the next one.
 
 #### My contribution
 
-I led product decisions and defined the photography rules and conversation flow. I limited trial feedback to two adjustments a photographer could try on the next frame.
-Codex assisted with the interface, tests, and replay adaptation.
+I **led product design** and defined the photography rules and conversation flow. I also reviewed the interface and approved the release criteria.
 
 ### [Fact-Checking a RAG Index](https://github.com/heliossoong/synthetic-rag-index-audit)
 
