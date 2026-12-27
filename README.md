@@ -15,7 +15,7 @@ I tested how well two versions of Qwen3-1.7B followed instructions. One learned 
 
 I gave both models four tries at each of 541 IFEval tasks. The second produced **20 more answers that followed every instruction**, yet solved **one fewer task** (417 versus 418).
 
-### [HalfBlue, your AI photography coach](https://github.com/heliossoong/halfblue-photography-agent)
+### [HalfBlue – AI Photo Coach](https://github.com/heliossoong/halfblue-photography-agent)
 
 Our seven-person course team built HalfBlue to help photographers choose where and when to shoot based on the available light and gear. It [reviews a test shot](https://github.com/heliossoong/halfblue-photography-agent#the-team) and suggests what to change for the next one.
 
