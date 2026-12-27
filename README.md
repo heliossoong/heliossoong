@@ -17,7 +17,7 @@ I gave both models four tries at each of 541 IFEval tasks. The second produced *
 
 ### [HalfBlue – AI Photo Coach](https://github.com/heliossoong/halfblue-photography-agent)
 
-HalfBlue uses the weather forecast, sunset times and the photographer’s gear to suggest where and when to shoot. It [reviews a test shot](https://github.com/heliossoong/halfblue-photography-agent#the-team) and suggests what to change for the next one.
+HalfBlue uses your location, the forecast and your gear to plan the shot you have in mind. Quick mode tells you what to do before the light fades. Learning mode suggests what to practice and which settings to try. For portraits, a reference photo and feedback on a test shot help 10+ beginners agree on where to stand and how to frame the picture.
 
 #### My contribution
 
