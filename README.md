@@ -11,9 +11,9 @@ My background in mathematical economics and data science has led me to the inter
 
 ### [Testing how well AI follows instructions](https://github.com/heliossoong/llm-sampling-coverage)
 
-With four attempts at each of 541 IFEval prompts, on-policy distillation yielded **20 more passing answers but covered one fewer prompt** than supervised fine-tuning.
+I used a course framework to train two versions of Qwen3-1.7B on different budgets. One studied sample answers. The other learned from [feedback on its own attempts](https://github.com/heliossoong/llm-sampling-coverage/blob/main/studies/part-ii.md).
 
-I used a course framework to train two Qwen3-1.7B LoRA adapters on the [same 160 math problems](https://github.com/heliossoong/llm-sampling-coverage/blob/main/studies/part-ii.md). The training budgets differed.
+I gave both models four tries at each of 541 IFEval tasks. The second produced **20 more answers that followed every instruction**, yet solved **one fewer task** (417 versus 418).
 
 ### [HalfBlue, your AI photography coach](https://github.com/heliossoong/halfblue-photography-agent)
 
@@ -24,12 +24,6 @@ The repository includes two scripted sessions you can replay offline in Streamli
 
 I led product decisions and defined the photography rules and conversation flow. I limited trial feedback to two adjustments a photographer could try on the next frame.
 Codex assisted with the interface, tests, and replay adaptation.
-
-### [Who gets a call from the bank?](https://github.com/heliossoong/bank-marketing)
-
-In my simulation, a bank could afford to call 1,200 of 8,000 potential depositors. I tested five model families and [32 selection rules](https://github.com/heliossoong/bank-marketing#reproduce-the-decision) using nested cross-validation.
-
-The ranking of likely depositors improved, but the estimated profit gain of $152.40 per campaign fell short of the $240 threshold for switching models. **The call list stayed the same.**
 
 ### [Synthetic RAG Index Audit](https://github.com/heliossoong/synthetic-rag-index-audit)
 
@@ -42,3 +36,9 @@ The public repository includes retrieval checks and offline reproduction of the 
 #### My contribution
 
 I was responsible for study design, execution controls, statistical analysis, and reporting. I kept both builds of each question together in the paired analysis. Codex assisted the team with code and analysis.
+
+### [Who gets a call from the bank?](https://github.com/heliossoong/bank-marketing)
+
+In my simulation, a bank could afford to call 1,200 of 8,000 potential depositors. I tested five model families and [32 selection rules](https://github.com/heliossoong/bank-marketing#reproduce-the-decision) using nested cross-validation.
+
+The ranking of likely depositors improved, but the estimated profit gain of $152.40 per campaign fell short of the $240 threshold for switching models. **The call list stayed the same.**
