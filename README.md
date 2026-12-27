@@ -21,7 +21,7 @@ HalfBlue plans a shoot around the picture you want, the local forecast and the g
 
 #### My contribution
 
-I **led our team of seven** and set HalfBlue’s product priorities. Drawing on my experience as a photographer, I designed the conversation flow and the rules behind HalfBlue’s advice. I also reviewed code and helped improve mobile interactions and system performance.
+I led our seven-person team in building HalfBlue with Python, Streamlit and PostgreSQL. I set product priorities and defined the photography rules and conversation flow behind our two Dify workflows for shoot planning and photo review. I also helped improve mobile usability and system performance.
 
 ### [Fact-Checking a RAG Index](https://github.com/heliossoong/synthetic-rag-index-audit)
 
