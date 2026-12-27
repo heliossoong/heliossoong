@@ -9,7 +9,7 @@ My background in mathematical economics and data science has led me to the inter
 
 ## 🛠️ Selected projects
 
-### [Testing how well AI follows instructions](https://github.com/heliossoong/llm-sampling-coverage)
+### [	LLM Instruction Following](https://github.com/heliossoong/llm-sampling-coverage)
 
 I used a course framework to train two versions of Qwen3-1.7B on different budgets. One studied sample answers. The other learned from [feedback on its own attempts](https://github.com/heliossoong/llm-sampling-coverage/blob/main/studies/part-ii.md).
 
@@ -25,7 +25,7 @@ The repository includes two scripted sessions you can replay offline in Streamli
 I led product decisions and defined the photography rules and conversation flow. I limited trial feedback to two adjustments a photographer could try on the next frame.
 Codex assisted with the interface, tests, and replay adaptation.
 
-### [Synthetic RAG Index Audit](https://github.com/heliossoong/synthetic-rag-index-audit)
+### [Fact-Checking a RAG Index](https://github.com/heliossoong/synthetic-rag-index-audit)
 
 Our course team tested whether checking individual claims improves a synthetic RAG index when a failed check replaces the entire passage.
 
@@ -37,7 +37,7 @@ The public repository includes retrieval checks and offline reproduction of the 
 
 I was responsible for study design, execution controls, statistical analysis, and reporting. I kept both builds of each question together in the paired analysis. Codex assisted the team with code and analysis.
 
-### [Who gets a call from the bank?](https://github.com/heliossoong/bank-marketing)
+### [Bank Marketing Optimization](https://github.com/heliossoong/bank-marketing)
 
 In my simulation, a bank could afford to call 1,200 of 8,000 potential depositors. I tested five model families and [32 selection rules](https://github.com/heliossoong/bank-marketing#reproduce-the-decision) using nested cross-validation.
 
