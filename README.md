@@ -17,11 +17,11 @@ I gave both models four tries at each of 541 IFEval tasks. The second produced *
 
 ### [HalfBlue – AI Photo Coach](https://github.com/heliossoong/halfblue-photography-agent)
 
-Our seven-person course team built HalfBlue to help photographers choose where and when to shoot based on the available light and gear. It [reviews a test shot](https://github.com/heliossoong/halfblue-photography-agent#the-team) and suggests what to change for the next one.
+HalfBlue uses the weather forecast, sunset times and the photographer’s gear to suggest where and when to shoot. It [reviews a test shot](https://github.com/heliossoong/halfblue-photography-agent#the-team) and suggests what to change for the next one.
 
 #### My contribution
 
-I **led product design** and defined the photography rules and conversation flow. I also reviewed the interface and approved the release criteria.
+I **led our team of seven** and set HalfBlue’s product priorities. Drawing on my experience as a photographer, I designed the conversation flow and the rules behind HalfBlue’s advice. I also reviewed code and helped improve mobile interactions and system performance.
 
 ### [Fact-Checking a RAG Index](https://github.com/heliossoong/synthetic-rag-index-audit)
 
