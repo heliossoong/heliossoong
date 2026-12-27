@@ -25,11 +25,7 @@ I **led product design** and defined the photography rules and conversation flow
 
 ### [Fact-Checking a RAG Index](https://github.com/heliossoong/synthetic-rag-index-audit)
 
-Our course team tested whether checking individual claims improves a synthetic RAG index when a failed check replaces the entire passage.
-
-Across two exploratory builds, grounded answers changed from 146/200 to 144/200. The reported 95% paired bootstrap interval was −6 to +4 percentage points.
-
-The public repository includes retrieval checks and offline reproduction of the study tables.
+Our team tested whether fact-checking a search index improved a chatbot’s answers about Python. If one claim failed, we replaced the entire AI summary with the source text. [In our audit](https://github.com/heliossoong/synthetic-rag-index-audit#key-findings), **three supported claims disappeared. All three unsupported claims survived.**
 
 #### My contribution
 
