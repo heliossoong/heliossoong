@@ -37,6 +37,6 @@ I was responsible for study design, execution controls, statistical analysis, an
 
 ### [Bank Marketing Optimization](https://github.com/heliossoong/bank-marketing)
 
-In my simulation, a bank could afford to call 1,200 of 8,000 potential depositors. I tested five model families and [32 selection rules](https://github.com/heliossoong/bank-marketing#reproduce-the-decision) using nested cross-validation.
+Which 1,200 of 8,000 potential depositors should a bank call? I simulated the campaign and tested five model families and [32 selection rules](https://github.com/heliossoong/bank-marketing#reproduce-the-decision) using nested cross-validation.
 
 The ranking of likely depositors improved, but the estimated profit gain of $152.40 per campaign fell short of the $240 threshold for switching models. **The call list stayed the same.**
