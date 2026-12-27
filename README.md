@@ -25,13 +25,11 @@ The repository includes two scripted sessions you can replay offline in Streamli
 I led product decisions and defined the photography rules and conversation flow. I limited trial feedback to two adjustments a photographer could try on the next frame.
 Codex assisted with the interface, tests, and replay adaptation.
 
-### [Bank Marketing Prediction and Profit Optimization](https://github.com/heliossoong/bank-marketing)
+### [Who gets a call from the bank?](https://github.com/heliossoong/bank-marketing)
 
-I engineered features from contact history and compared five model families to predict term deposit subscriptions. I used nested cross-validation to evaluate 32 targeting rules for a $24,000 campaign and checked for data leakage at the time of customer selection.
+In my simulation, a bank could afford to call 1,200 of 8,000 potential depositors. I tested five model families and [32 selection rules](https://github.com/heliossoong/bank-marketing#reproduce-the-decision) using nested cross-validation.
 
-Mean ROC AUC rose from 0.80276 to 0.80397, but the estimated profit gain fell short of the threshold for switching models. All 26,246 out-of-fold contact decisions stayed the same.
-
-You can recalculate estimated profit offline without customer records. AI assisted with implementation, review, and the replay.
+The ranking of likely depositors improved, but the estimated profit gain of $152.40 per campaign fell short of the $240 threshold for switching models. **The call list stayed the same.**
 
 ### [Synthetic RAG Index Audit](https://github.com/heliossoong/synthetic-rag-index-audit)
 
