@@ -11,11 +11,9 @@ My background in mathematical economics and data science has led me to the inter
 
 ### [Language Model Sampling Coverage](https://github.com/heliossoong/llm-sampling-coverage)
 
-I trained two Qwen3-1.7B LoRA adapters with a course framework and compared supervised fine-tuning with on-policy distillation.
+With four attempts at each of 541 IFEval prompts, on-policy distillation yielded **20 more passing answers but covered one fewer prompt** than supervised fine-tuning.
 
-On IFEval, distillation yielded 1,487 passing responses versus 1,467 for supervised fine-tuning, from 2,164 draws per adapter. Across four draws per prompt, it covered 417 of 541 prompts versus 418. The two training configurations used different budgets.
-
-The repository includes offline table checks and separate studies on checkpoint selection and GRPO rewards.
+I used a course framework to train two Qwen3-1.7B LoRA adapters on the [same 160 math problems](https://github.com/heliossoong/llm-sampling-coverage/blob/main/studies/part-ii.md). The training budgets differed.
 
 ### [HalfBlue](https://github.com/heliossoong/halfblue-photography-agent)
 
