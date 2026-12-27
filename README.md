@@ -29,7 +29,7 @@ Our team tested whether fact-checking a search index improved a chatbot’s answ
 
 #### My contribution
 
-I was responsible for study design, execution controls, statistical analysis, and reporting. I kept both builds of each question together in the paired analysis. Codex assisted the team with code and analysis.
+I was responsible for study design, execution controls, and statistical analysis. I kept both builds of each question together in the paired analysis. Codex assisted the team with code and analysis.
 
 ### [Bank Marketing Optimization](https://github.com/heliossoong/bank-marketing)
 
