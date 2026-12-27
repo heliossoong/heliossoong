@@ -15,7 +15,7 @@ With four attempts at each of 541 IFEval prompts, on-policy distillation yielded
 
 I used a course framework to train two Qwen3-1.7B LoRA adapters on the [same 160 math problems](https://github.com/heliossoong/llm-sampling-coverage/blob/main/studies/part-ii.md). The training budgets differed.
 
-### [HalfBlue](https://github.com/heliossoong/halfblue-photography-agent)
+### [HalfBlue, your AI photography coach](https://github.com/heliossoong/halfblue-photography-agent)
 
 Our seven-person course team built a photography coach that plans shoots around light and gear and suggests what to change after a trial shot.
 The repository includes two scripted sessions you can replay offline in Streamlit.
