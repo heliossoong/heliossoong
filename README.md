@@ -11,7 +11,7 @@ My background in mathematical economics and data science has led me to the inter
 
 ### [	LLM Instruction Following](https://github.com/heliossoong/llm-sampling-coverage)
 
-I used a course framework to train two versions of Qwen3-1.7B on different budgets. One studied sample answers. The other learned from [feedback on its own attempts](https://github.com/heliossoong/llm-sampling-coverage/blob/main/studies/part-ii.md).
+I tested how well two versions of Qwen3-1.7B followed instructions. One learned from sample answers, the other from [feedback on its own attempts](https://github.com/heliossoong/llm-sampling-coverage/blob/main/studies/part-ii.md). I trained both with a course framework and different budgets.
 
 I gave both models four tries at each of 541 IFEval tasks. The second produced **20 more answers that followed every instruction**, yet solved **one fewer task** (417 versus 418).
 
